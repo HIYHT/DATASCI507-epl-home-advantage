@@ -4,6 +4,8 @@ DATASCI 507 final project (Fall 2026), Huanyang Tan, University of Michigan.
 
 This project uses 25 Premier League seasons (2000/01–2024/25, 9,500 matches) to study how home advantage changed when matches were played behind closed doors during the COVID-19 pandemic. Each match is labeled by crowd status (Normal, Empty, Limited, Post), and the change in home advantage is estimated with ordinary least squares regression, controlling for a long-term trend and team strength. The project also compares different definitions of the pandemic period, runs a power simulation, and looks at yellow cards and fouls.
 
+The final report (IEEE conference format) is `Tan_Huanyang_DATASCI507_Final_Report.pdf` in this repository.
+
 ## Research questions
 
 1. **RQ1:** How did home advantage (goal difference) differ between pre-pandemic, behind-closed-doors and post-reopening matches?
@@ -33,10 +35,11 @@ The 1,020 matches that appear in both sources agree on every variable.
 ├── figures/                  # figures used in the report
 ├── tables/                   # result tables (CSV)
 ├── requirements.txt
-└── README.md
+├── README.md
+└── Tan_Huanyang_DATASCI507_Final_Report.pdf   # final report
 ```
 
-The tables `table1_season_counts.csv`, `period_summary.csv`, `baseline_model.csv`, `trend_model.csv` and the figure `fig1_season_gd.png` come from `01_data_quality.ipynb` and were used in the project proposal (before the missing matches were filled). All other tables and figures come from `03_models.ipynb` and use the complete data.
+The tables `table1_season_counts.csv`, `period_summary.csv`, `baseline_model.csv`, `trend_model.csv` and the figure `fig1_season_gd.png` come from `01_data_quality.ipynb` and were used in the project proposal (before the missing matches were filled). All other tables and figures come from `03_models.ipynb` and use the complete data. The figures used in the final report are `fig1_ieee.png`, `fig2_ieee.png` and `fig3_ieee.png` (redrawn at IEEE column size in the last cell of `03_models.ipynb`).
 
 ## How to run
 
